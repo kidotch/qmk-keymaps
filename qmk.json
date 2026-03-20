@@ -1,0 +1,6 @@
+{
+    "userspace_version": "1.1",
+    "build_targets": [
+        ["dailycraft/claw44/rev1", "default"]
+    ]
+}
